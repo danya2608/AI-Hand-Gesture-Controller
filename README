@@ -1,0 +1,45 @@
+AI Hand Gesture Computer Controller
+
+Project Overview
+
+An AI-powered computer control system that uses hand gestures to control mouse movements, clicks, and scrolling without using a physical mouse.
+
+Features
+
+- Real-time hand detection
+- Hand gesture recognition
+- Mouse cursor movement
+- Left and right click
+- Gesture-based scrolling
+
+Technologies Used
+
+- Python
+- OpenCV
+- MediaPipe
+- PyAutoGUI
+- NumPy
+
+Installation
+
+Install the required libraries:
+
+pip install -r requirements.txt
+
+How to Run
+
+python main.py
+
+Project Files
+
+- "main.py" – Main application code
+- "hand_landmarker.task" – Hand landmark model
+- "requirements.txt" – Required Python libraries
+
+Author
+
+Danya R
+
+Project Type
+
+Mini Project – Artificial Intelligence / Python
